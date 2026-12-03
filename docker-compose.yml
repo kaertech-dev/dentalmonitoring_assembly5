@@ -1,8 +1,8 @@
 services:
-  dentalmonitoring_assembly5:
+  dentalmonitoring_assembly2:
     build: .
-    image: mainboard_assembly5
-    container_name: dentalmonitoring_assembly5
+    image: mainboard_assembly2
+    container_name: dentalmonitoring_assembly2
     ports:
       - "5056:5056"
     restart: always
