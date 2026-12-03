@@ -1,4 +1,4 @@
-# mainboard_assembly5
+# mainboard_assembly2
 
 ## Configuration
 
@@ -19,13 +19,13 @@ operation times out, API requests return HTTP 503 with a retry message rather
 than waiting for the Gunicorn worker timeout. Production-sized admin query
 performance still needs validation against the deployment database.
 This app reads and writes the production `dentalmonitoring.uiboard_main` and
-`dentalmonitoring.mainboard_assembly1` tables.
+`dentalmonitoring.mainboard_assembly2` tables.
 
 Scan the LED-board serial first. It must exist in `uiboard_main` and have
-`test`, and `vi3` set to `1`.
+`test`set to `1`.
 Then scan the mainboard serial. It must exist in `mainboard_main` and have
-`progtest`, `soldering`, `vi1`, `assembly1`, `vi4`, `assembly2`, `assembly3`, `assembly4`, set to `1`
-before the app records the assembly1 result in `mainboard_assembly1`.
-Each assembly1 record includes the scanned LED-board serial in its `uiboard`
+`progtest`, `soldering`, `vi1`, `assembly1` set to `1`
+before the app records the assembly2 result in `mainboard_assembly2`.
+Each assembly2 record includes the scanned LED-board serial in its `uiboard`
 column. Failed inspections are recorded with mainboard serial suffixes `_1`
 through `_3`; a fourth FAIL attempt is not accepted.
